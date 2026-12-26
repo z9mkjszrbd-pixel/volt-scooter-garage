@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="VOLT SCOOTER GARAGE — reparación, mantenimiento y personalización de patinetes eléctricos en Benidorm.">
+  <title>VOLT SCOOTER GARAGE | Patinetes eléctricos</title>
+  <style>
+    :root{--bg:#0b0b0c;--panel:#151517;--muted:#a5a5aa;--red:#ed252b;--white:#f7f7f7;--line:#29292d}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(10,10,11,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:900;letter-spacing:1.3px;font-size:17px}
+    .brand span{color:var(--red)}
+    nav{display:flex;gap:22px;font-size:13px;color:#ddd}
+    nav a:hover{color:var(--red)}
+    .menu{display:none;background:none;border:1px solid #444;color:white;border-radius:8px;padding:8px 11px;font-size:20px}
+    .hero{position:relative;overflow:hidden;padding:100px 0 90px;background:radial-gradient(ellipse at 82% 35%,rgba(237,37,43,.22),transparent 36%),linear-gradient(115deg,#101012 0%,#09090a 68%)}
+    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(237,37,43,.22);border-radius:50%;right:-100px;top:45px;box-shadow:0 0 0 35px rgba(237,37,43,.035),0 0 0 75px rgba(237,37,43,.025)}
+    .eyebrow{color:var(--red);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+    h1{font-size:clamp(42px,8vw,82px);line-height:.98;letter-spacing:-3px;margin:18px 0;max-width:760px;font-weight:900}
+    h1 span{color:var(--red)}
+    .lead{max-width:560px;color:#c5c5c9;font-size:17px;margin:22px 0 30px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:6px;font-weight:800;font-size:13px;letter-spacing:.4px;transition:.2s}
+    .primary{background:var(--red);color:white}.primary:hover{background:#ff3b40;transform:translateY(-2px)}
+    .secondary{border:1px solid #555;color:white}.secondary:hover{border-color:var(--red);color:var(--red)}
+    section{padding:76px 0}
+    .section-head{max-width:650px;margin-bottom:32px}
+    h2{font-size:clamp(29px,5vw,43px);line-height:1.08;margin:10px 0 12px;letter-spacing:-1px}
+    .sub{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;min-height:185px}
+    .icon{width:42px;height:42px;border-radius:9px;background:rgba(237,37,43,.13);display:grid;place-items:center;color:var(--red);font-size:21px;margin-bottom:18px}
+    .card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .darkband{background:#111113;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .pill{border:1px solid #3a3a40;padding:10px 15px;border-radius:5px;font-weight:800;font-size:13px;color:#ddd}
+    .price-note{font-size:12px;color:var(--muted);margin-top:20px}
+    .price{font-size:28px;font-weight:900;color:var(--red);margin:10px 0}
+    .price small{font-size:12px;color:var(--muted);font-weight:500}
+    .contact-box{background:linear-gradient(120deg,#1a1a1d,#111113);border:1px solid #35353a;border-radius:12px;padding:clamp(24px,5vw,46px);display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .contact-box p{color:var(--muted);margin-bottom:0}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#888;font-size:12px}
+    footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:18px;bottom:18px;z-index:20;background:#20bd64;color:#06190e;border-radius:999px;padding:13px 17px;font-size:13px;font-weight:900;box-shadow:0 8px 30px #0008}
+    @media(max-width:760px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#101012;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column}.menu{display:block}.grid{grid-template-columns:1fr}.hero{padding:78px 0 70px}.hero:after{right:-230px;opacity:.5}.contact-box{align-items:flex-start;flex-direction:column}section{padding:60px 0}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">VOLT <span>SCOOTER</span> GARAGE</a>
+      <button class="menu" aria-label="Abrir menú" onclick="document.querySelector('nav').classList.toggle('open');document.querySelector('nav').style.display=document.querySelector('nav').classList.contains('open')?'flex':'none'">☰</button>
+      <nav>
+        <a href="#servicios">SERVICIOS</a><a href="#marcas">MARCAS</a><a href="#tarifas">TARIFAS</a><a href="#contacto">CONTACTO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <div class="eyebrow">Benidorm · Alicante</div>
+        <h1>QUE TU PATINETE<br>NO TE <span>FALLE.</span></h1>
+        <p class="lead">Reparación, mantenimiento y personalización de patinetes eléctricos. Atención directa y soluciones para que vuelvas a rodar.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/34663411426?text=Hola%2C%20quiero%20consultar%20una%20reparaci%C3%B3n%20para%20mi%20patinete." target="_blank" rel="noopener">CONSULTAR POR WHATSAPP ↗</a>
+          <a class="btn secondary" href="#servicios">VER SERVICIOS</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Qué hacemos</div><h2>SERVICIO PARA TU SCOOTER</h2><p class="sub">Consulta disponibilidad, compatibilidad y presupuesto antes de realizar cualquier trabajo.</p></div>
+        <div class="grid">
+          <article class="card"><div class="icon">⚙</div><h3>Mecánica y mantenimiento</h3><p>Revisión general, ajustes, tornillería, holguras y mantenimiento preventivo.</p></article>
+          <article class="card"><div class="icon">◉</div><h3>Ruedas y pinchazos</h3><p>Revisión de neumáticos, cámaras y válvulas. Consulta medidas y disponibilidad.</p></article>
+          <article class="card"><div class="icon">▤</div><h3>Frenos</h3><p>Comprobación, ajuste y sustitución de componentes compatibles.</p></article>
+          <article class="card"><div class="icon">⌁</div><h3>Diagnóstico eléctrico</h3><p>Revisión inicial de conexiones, mandos, cableado y posibles fallos electrónicos.</p></article>
+          <article class="card"><div class="icon">✦</div><h3>Personalización</h3><p>Accesorios y mejoras estéticas. Se comprueba la compatibilidad de cada pieza.</p></article>
+          <article class="card"><div class="icon">＋</div><h3>Accesorios y montaje</h3><p>Consulta sobre instalación de accesorios y componentes para tu modelo.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="darkband" id="marcas">
+      <div class="wrap">
+        <div class="eyebrow">Marcas y modelos</div><h2>¿QUÉ PATINETE TIENES?</h2>
+        <p class="sub">Consulta antes de venir para confirmar que podemos atender tu modelo y conseguir las piezas necesarias.</p>
+        <div class="brands"><span class="pill">XIAOMI</span><span class="pill">NAVEE</span><span class="pill">DUALTRON</span><span class="pill">KUKIRIN</span><span class="pill">SEGWAY-NINEBOT</span><span class="pill">OTRAS MARCAS</span></div>
+      </div>
+    </section>
+
+    <section id="tarifas">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Precios orientativos</div><h2>TRANSPARENCIA DESDE EL PRINCIPIO</h2><p class="sub">Los importes definitivos dependen del modelo, la avería, las piezas y la mano de obra. Pide presupuesto antes de aceptar la reparación.</p></div>
+        <div class="grid">
+          <article class="card"><h3>Revisión inicial</h3><div class="price">Consultar</div><p>Valoración del problema y comprobación básica según el caso.</p></article>
+          <article class="card"><h3>Reparaciones</h3><div class="price">Presupuesto</div><p>Precio según avería, tiempo de trabajo y recambios necesarios.</p></article>
+          <article class="card"><h3>Personalizaciones</h3><div class="price">Presupuesto</div><p>Según accesorios, compatibilidad e instalación solicitada.</p></article>
+        </div>
+        <p class="price-note">No se muestran tarifas cerradas hasta confirmar los servicios, costes y disponibilidad reales del taller.</p>
+      </div>
+    </section>
+
+    <section class="darkband" id="contacto">
+      <div class="wrap">
+        <div class="contact-box">
+          <div><div class="eyebrow">Contacto directo</div><h2>HABLEMOS DE TU PATINETE.</h2><p>Benidorm, Alicante · Atención por WhatsApp</p><p>+34 663 41 14 26</p></div>
+          <a class="btn primary" href="https://wa.me/34663411426?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20vuestros%20servicios." target="_blank" rel="noopener">ESCRIBIR POR WHATSAPP ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><span>© <span id="year"></span> VOLT SCOOTER GARAGE</span><span>Benidorm · Alicante</span><span>Web informativa · Consulta condiciones antes de contratar.</span></div></footer>
+  <a class="wa-float" href="https://wa.me/34663411426?text=Hola%2C%20tengo%20una%20consulta%20sobre%20mi%20patinete." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WhatsApp ↗</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
